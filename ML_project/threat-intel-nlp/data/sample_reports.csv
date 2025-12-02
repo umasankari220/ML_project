@@ -1,0 +1,4 @@
+id,title,report_text
+1,Phishing campaign,"A phishing email campaign is distributing malware called EvilGopher. Observed callout to 192.0.2.44 and the domain bad-example[.]com. MD5: d41d8cd98f00b204e9800998ecf8427e. Refer to CVE-2021-40444 in the report."
+2,Ransomware outbreak,"Several machines were infected by LockCrypt RAT (aka Locky). C2 IP 198.51.100.23 and domain ransom-site.com. SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855. No CVE referenced." 
+3,Supply-chain compromise,"A supply-chain attack using a malicious package. Noted IOC: 203.0.113.5 and domain supply-mal[.]io. Possible TTP: code signing abuse."

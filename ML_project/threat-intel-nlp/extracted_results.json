@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "title": "Phishing campaign",
+    "text_snippet": "A phishing email campaign is distributing malware called EvilGopher. Observed callout to 192.0.2.44 and the domain bad-example.com. MD5: d41d8cd98f00b204e9800998ecf8427e. Refer to CVE-2021-40444 in the report.",
+    "iocs": {
+      "ips": [
+        "192.0.2.44"
+      ],
+      "domains": [
+        "bad-example.com"
+      ],
+      "cves": [
+        "CVE-2021-40444"
+      ],
+      "hashes": {
+        "md5": [
+          "d41d8cd98f00b204e9800998ecf8427e"
+        ],
+        "sha1": [],
+        "sha256": []
+      }
+    },
+    "entities": [
+      {
+        "text": "phishing",
+        "label": "TTP",
+        "start_char": 2,
+        "end_char": 10
+      },
+      {
+        "text": "EvilGopher",
+        "label": "MALWARE",
+        "start_char": 57,
+        "end_char": 67
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Ransomware outbreak",
+    "text_snippet": "Several machines were infected by LockCrypt RAT (aka Locky). C2 IP 198.51.100.23 and domain ransom-site.com. SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855. No CVE referenced.",
+    "iocs": {
+      "ips": [
+        "198.51.100.23"
+      ],
+      "domains": [
+        "ransom-site.com"
+      ],
+      "cves": [],
+      "hashes": {
+        "md5": [],
+        "sha1": [],
+        "sha256": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ]
+      }
+    },
+    "entities": [
+      {
+        "text": "LockCrypt RAT",
+        "label": "MALWARE",
+        "start_char": 34,
+        "end_char": 47
+      },
+      {
+        "text": "Locky",
+        "label": "MALWARE",
+        "start_char": 53,
+        "end_char": 58
+      },
+      {
+        "text": "C2",
+        "label": "TTP",
+        "start_char": 61,
+        "end_char": 63
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Supply-chain compromise",
+    "text_snippet": "A supply-chain attack using a malicious package. Noted IOC: 203.0.113.5 and domain supply-mal.io. Possible TTP: code signing abuse.",
+    "iocs": {
+      "ips": [
+        "203.0.113.5"
+      ],
+      "domains": [
+        "supply-mal.io"
+      ],
+      "cves": [],
+      "hashes": {
+        "md5": [],
+        "sha1": [],
+        "sha256": []
+      }
+    },
+    "entities": [
+      {
+        "text": "supply-chain attack",
+        "label": "TTP",
+        "start_char": 2,
+        "end_char": 21
+      },
+      {
+        "text": "malicious package",
+        "label": "TTP",
+        "start_char": 30,
+        "end_char": 47
+      },
+      {
+        "text": "code signing abuse",
+        "label": "TTP",
+        "start_char": 112,
+        "end_char": 130
+      }
+    ]
+  }
+]
